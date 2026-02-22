@@ -86,4 +86,4 @@ Due to confidentiality, original feature names are not available.
 ## 📎 Article
 
 A detailed explanation of this project is available on Medium:
-(Insert your article link here)
+https://medium.com/@alexkpinto/12334c1e5896 
